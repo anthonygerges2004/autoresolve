@@ -1,0 +1,17 @@
+{
+  "name": "advances-mid",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n api,app,video -c blue,green,magenta \"npm run dev --prefix api\" \"npm run dev --prefix app\" \"npm run dev --prefix api/sockets\"",
+    "dev:app-api": "concurrently -n api,app -c blue,green \"npm run dev --prefix api\" \"npm run dev --prefix app\"",
+    "install:all": "npm install && npm install --prefix api && npm install --prefix app && npm install --prefix api/sockets",
+    "test:api": "npm test --prefix api",
+    "lint:app": "npm run lint --prefix app",
+    "lint:api": "npm run lint --prefix api",
+    "build:app": "npm run build --prefix app",
+    "build:api": "npm run build --prefix api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,17 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type DashboardSummaryGql {
+  totalVehicles: Int!
+  userBalance: Float!
+}
+
+"""
+Arbitrary JSON value (object, array, string, number, boolean, or null).
+"""
+scalar JSON
+
+type Query {
+  dashboardSummary: DashboardSummaryGql!
+}

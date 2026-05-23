@@ -1,0 +1,18 @@
+{
+  "name": "autoresolve-video-signal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Socket.IO WebRTC signaling for user/sub-admin → admin video calls",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "advances-mid": "file:../..",
+    "dotenv": "^16.4.5",
+    "jsonwebtoken": "^9.0.2",
+    "socket.io": "^4.8.1"
+  }
+}
